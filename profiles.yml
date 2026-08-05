@@ -3,12 +3,20 @@ snowflake_demo:
   outputs:
     dev:
       type: snowflake
-      account: "{{ env_var('DBT_SNOWFLAKE_ACCOUNT') }}"
-      user: "{{ env_var('DBT_SNOWFLAKE_USER') }}"
-      password: "{{ env_var('DBT_SNOWFLAKE_PASSWORD') }}"
-      role: "{{ env_var('DBT_SNOWFLAKE_ROLE') }}"
-      database: "{{ env_var('DBT_SNOWFLAKE_DATABASE') }}"
-      warehouse: "{{ env_var('DBT_SNOWFLAKE_WAREHOUSE') }}"
-      schema: "{{ env_var('DBT_SNOWFLAKE_SCHEMA', 'PUBLIC') }}"
+      account: SO71992-BDO-DBT-PROJECTS
+      user: AOCANDO
+      password: "IbF=6j+ABW#I5z]2V,&:"
+      role: ACCOUNTADMIN
+      database: analytics
+      warehouse: transforming
+      schema: dbt_aocando
+      protocol: http
+      port: 443
       threads: 1
-      client_session_keep_alive: False
+      client_session_keep_alive: true
+      reuse_connections: true
+      insecure_mode: false
+      connect_retries: 3
+      connect_timeout: 600
+      retry_on_database_errors: false
+      retry_all: false

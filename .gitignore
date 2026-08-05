@@ -5,3 +5,4 @@ logs/
 .user.yml
 *.log
 __pycache__/
+dbt_internal_packages/

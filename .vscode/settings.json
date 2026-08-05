@@ -1,0 +1,9 @@
+{
+  "dbt.enableLegacyMode": false,
+  "dbt.projectRoot": "${workspaceFolder}",
+  "dbt.profilesDir": "${workspaceFolder}",
+  "dbt.dbtPythonEnvironment": "${workspaceFolder}\\.venv",
+  "files.associations": {
+    "*.sql": "sql"
+  }
+}
